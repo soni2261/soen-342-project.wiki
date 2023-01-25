@@ -1,7 +1,7 @@
 Welcome to the  ___ wiki!
 
 # About
-Crafting and building of a dating app
+Crafting and building of a dating app (change this)
 
 # Team
 * Ibrahim Daami brahim.daami@gmail.com
