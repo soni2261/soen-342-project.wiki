@@ -6,7 +6,7 @@ Tasks done:
 * Choice between the food delivery app and dating app was done.
   The dating app was chosen.
 * The separation of tasks was done.
-* Talked about wheter our app would have a swipe feature
+* Talked about whether our app would have a swipe feature
   or a profile feature. It was decided both would be used.
 * Saw availabilities for the next two meetings, and decided when the third meeting would be.
 
