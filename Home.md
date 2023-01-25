@@ -4,4 +4,9 @@ Welcome to the  ___ wiki!
 Crafting and building of a dating app
 
 # Team
+* Ibrahim Daami brahim.daami@gmail.com
+* Maria Ghobrial maria_ghobrial16@outlook.com
+* Mylène Hilary Fotso Tsafack hilary.fotso22@gmail.com
+* Tasnim Niloy 
+* Sonia Rahal 
 * Rosalie Yelle rosalieyelle@gmail.com
