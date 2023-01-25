@@ -17,5 +17,16 @@ Task to be done:
 * Review of everyone's part, to be up to date.
 
 # Meeting #2: Date: Jan 26th, 2023 11:45 AM
+Attendees:
 
+Task done:
+*
+Tasks to be done:
+*
 # Meeting #3: Date: Jan 28th, 2023  ???PM
+Attendees:
+
+Task done:
+*
+Tasks to be done:
+*
