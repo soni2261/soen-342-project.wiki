@@ -17,16 +17,26 @@ Task to be done:
 * Review of everyone's part, to be up to date.
 
 # Meeting #2: Date: Jan 26th, 2023 11:45 AM
+Attendees: Ahmed, Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
+
+Task done: 
+* The choice of referencing method was chosen (IEEE)
+* The information needed in the Github was clarified
+* The information/details needed in the proposal PDF was clarified (No need to go into big details, consice is better).
+* It was mentionned that the mock of the app will be done in sprint 3
+
+Tasks to be done:
+* Review of the work done by everyone
+* Adding issues to github to show what was the task seperation
+* The name of the application
+
+# Meeting #3: Date: Jan 29th, 2023  7PM
 Attendees:
 
 Task done:
-*
-Tasks to be done:
-*
-# Meeting #3: Date: Jan 28th, 2023  ???PM
-Attendees:
+* The name of the application was chosen
+* The review of the document and Github was reviewed
+* The submition of the document was done
 
-Task done:
-*
 Tasks to be done:
-*
+* Get the needed information for sprint 2
