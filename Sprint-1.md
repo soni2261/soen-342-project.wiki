@@ -29,7 +29,7 @@ Task done:
 
 Tasks to be done:
 * Review of the work done by everyone.
-* Adding issues to github to show what was the task seperation.
+* Adding issues to GitHub to show what was the task separation.
 * The name of the application.
 
 # Meeting #3: Date: Jan 29th, 2023  7PM
