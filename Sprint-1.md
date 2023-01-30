@@ -24,7 +24,7 @@ Attendees: Ahmed, Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
 Task done: 
 * The choice of referencing method: IEEE.
 * The information needed in the Github was clarified.
-* The information/details needed in the proposal PDF was clarified (No need to go into big details, consice is better).
+* The information/details needed in the proposal PDF was clarified (No need to go into big details, concise is better).
 * It was mentionned that the mock of the app will be done in sprint 3.
 
 Tasks to be done:
@@ -33,7 +33,7 @@ Tasks to be done:
 * The name of the application.
 
 # Meeting #3: Date: Jan 29th, 2023  7PM
-Attendees:
+Attendees: Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
 
 Task done:
 * The name of the application was chosen.
@@ -41,4 +41,4 @@ Task done:
 * The submition of the document was done.
 
 Tasks to be done:
-* Get the needed information for sprint 2
+* Get the needed information for sprint 2.
