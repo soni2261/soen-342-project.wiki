@@ -3,7 +3,8 @@ Attendees: Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
 
 Task done:
 * Seperation of tasks
-* Addition to the new issues on GitHub 
+* Addition to the new issues on GitHub
+
 Tasks to be done:
 * Get ready with material for the meeting with TA
 * Start working on each part accordingly
