@@ -10,12 +10,13 @@ Tasks to be done:
 * Start working on each part accordingly
 
 # Meeting #2: Date: Jan 25th, 2023 8:05 PM
-Attendees:
+Attendees: Ahmed, Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
 
 Task done:
-*
+*Clarificatons of most sections: 
+*Review of Spint I
 Tasks to be done:
-*
+*Finish each sections for review in the next meeting
 
 # Meeting #3: Date: Jan 29th, 2023 8:05 PM
 Attendees:
