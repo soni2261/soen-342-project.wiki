@@ -13,6 +13,7 @@ Tasks to be done:
 Attendees: Ahmed, Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
 
 Tasks done:
+
 Clarificatons of most sections for sprint 2: 
 * 1.1 References: Can have none, normally 2 references, no need to refer to lecture notes
 * 2 Positionning: Cannot change the tables
@@ -22,11 +23,12 @@ Clarificatons of most sections for sprint 2:
 * 4.2 Assumptions and Dependencies: example phone will be assumed, dependencies gps, database, etc.
 * 5 Product features: using the same material from sprint 1 is fine
 * 6 Risk and Feasibility: talk about how effective each solution is and cost. How to allocate resources, 
-  can it be done. This is the management. How it would work in real life. Maybe talk about laws and privacy.
+   can it be done. This is the management. How it would work in real life. Maybe talk about laws and privacy.
 
 Review of Spint I
+
 Tasks to be done:
-*Finish each sections for review in the next meeting
+* Finish each sections for review in the next meeting
 
 # Meeting #3: Date: Jan 29th, 2023 8:05 PM
 Attendees:
