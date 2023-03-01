@@ -14,6 +14,7 @@ Attendees: Ahmed, Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
 
 Task done:
 *Clarificatons of most sections: 
+**fkrgjsk
 *Review of Spint I
 Tasks to be done:
 *Finish each sections for review in the next meeting
