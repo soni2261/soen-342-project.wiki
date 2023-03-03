@@ -30,9 +30,12 @@ Review of Spint I
 Tasks to be done:
 * Finish each sections for review in the next meeting
 
-# Meeting #3: Date: Jan 29th, 2023 8:05 PM
-Attendees:
-Task done:
-*
+# Meeting #3: Date: March 3rd, 2023 7:00 PM
+Attendees: Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
+
+Tasks done:
+*The review of the document and Github was reviewed.
+*The submition of the document was done.
+
 Tasks to be done:
-*
+*Get the needed information for sprint 2.
