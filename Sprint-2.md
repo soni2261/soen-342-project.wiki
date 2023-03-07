@@ -34,8 +34,7 @@ Tasks to be done:
 Attendees: Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
 
 Tasks done:
-* The review of the document and Github was reviewed.
-* The submition of the document was done.
+* The review of what was done in the document and Github.
 
 Tasks to be done:
 * Get the needed information for sprint 3.
