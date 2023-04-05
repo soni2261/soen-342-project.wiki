@@ -1,4 +1,4 @@
-# Meeting #1: Date: March 29th, 2022 8:05 PM
+# Meeting #1: Date: March 30th, 2022 2:30 PM
 Attendees: Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
 
 Task done:
@@ -10,8 +10,8 @@ Tasks to be done:
 * Get ready with material for the meeting with TA
 * Start working on each part accordingly
 
-# Meeting #2: Date: Jan 25th, 2022 8:05 PM
-Attendees:
+# Meeting #2: Date: April 5th, 2022 1:35 PM
+Attendees: Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
 
 Task done:
 *
