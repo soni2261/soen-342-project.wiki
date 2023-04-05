@@ -1,8 +1,8 @@
-# Meeting #1: Date: Jan 20th, 2022 8:05 PM
-Attendees:
+# Meeting #1: Date: March 29th, 2022 8:05 PM
+Attendees: Ibrahim, Maria, Mylène, Tasnim, Sonia and Rosalie
 
 Task done:
-*
+* 
 Tasks to be done:
 *
 
