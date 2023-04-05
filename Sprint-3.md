@@ -7,7 +7,8 @@ Task done:
 * Clarification of some details by Mylène and Ibrahim
 
 Tasks to be done:
-* Do a good part of the assignment and 
+* Get ready with material for the meeting with TA
+* Start working on each part accordingly
 
 # Meeting #2: Date: Jan 25th, 2022 8:05 PM
 Attendees:
